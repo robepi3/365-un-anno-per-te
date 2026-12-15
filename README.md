@@ -1,4 +1,9 @@
-# 365 – Un anno per te
+# 365 – Un anno per te (archivio di migrazione)
+
+**Questo repository non è più il progetto attivo.** Nuovo sito ufficiale: https://365-un-anno-per-te.github.io/ – nuovo repository: https://github.com/365-un-anno-per-te/365-un-anno-per-te.github.io.
+
+Il sito precedente resta attivo soltanto per recuperare i dati salvati localmente: Home → Memoria e backup → Esporta, poi Importa sul nuovo dominio. Non cancellare i dati dell'app precedente prima del ripristino.
+
 
 Progetto autonomo, non collegato a ROBE FIT.
 
