@@ -1,21 +1,11 @@
 # 365 – Un anno per te
 
-Web app autonoma per il percorso personale. Questa repository è separata da ROBE FIT.
+Progetto autonomo, non collegato a ROBE FIT.
 
-## Fase di preparazione
+365 consegne originali calendarizzate dal 1 gennaio al 31 dicembre 2027. Preparazione facoltativa 14–31 dicembre 2026. Quattro trimestri, dodici aree, 52 settimane di calendario (1–3 gennaio avvio).
 
-Il percorso iniziale copre il 14–31 dicembre 2026 con 18 attività progressive e giornate festive alleggerite.
+Home, calendario, sfide quotidiane, diario. Dati locali: profilo, spunte, note, attività personali e revisioni. Backup JSON esportabile/importabile dalla Home. Copia locale ridondante; nessuna sincronizzazione con server. Non cancellare i dati del sito. Una giornata annuale vale al massimo un punto, proporzionale alle attività completate; dicembre 2026 non vale punti. Le date future sono consultabili ma non spuntabili.
 
-## Regola del punto giornaliero
+Service worker con cache versionata, aggiornamento online prioritario, eliminazione delle sole vecchie cache 365 e disponibilità offline dopo il primo caricamento. L'icona PNG esistente è mantenuta.
 
-Ogni giornata vale al massimo **1 punto**. La percentuale è `attività completate / attività programmate × 100`. Le attività personali aggiunte a una data entrano nel totale di quella giornata. Nessun voto separato per abitudine e nessuna penalità per i giorni saltati.
-
-## Dati e privacy
-
-I dati restano nel localStorage del browser. Usa Esporta backup per scaricare una copia JSON; Ripristina backup per recuperarla. Cancellare i dati del browser può cancellare i progressi se non hai un backup.
-
-## Installazione iPhone
-
-Apri la pagina pubblicata con Safari, tocca Condividi e scegli Aggiungi alla schermata Home. La modalità offline funziona dopo il primo caricamento completo.
-
-Questa è la fase iniziale, non ancora il programma completo delle 365 giornate.
+Fonte metodologica pubblica: https://365.efficacemente.com/ – contenuti quotidiani originali, non riprodotti dal corso.

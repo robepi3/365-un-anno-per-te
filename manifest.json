@@ -1,11 +1,12 @@
 {
   "name": "365 – Un anno per te",
   "short_name": "365",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#050505",
-  "theme_color": "#050505",
+  "background_color": "#0b0b0b",
+  "theme_color": "#111111",
   "icons": [
     {
       "src": "./icon.png",
